@@ -1,4 +1,4 @@
-"""Zero-dependency CLI for entelechy-imago-arete-compass."""
+"""Zero-dependency CLI for entelechy."""
 from __future__ import annotations
 
 import argparse
@@ -22,7 +22,7 @@ def _load_json(source: str) -> Any:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="entelechy-imago-arete-compass",
+        prog="entelechy",
         description="Entelechy principles, Imago drift, Arete virtue ledger, and Hero's Compass.",
     )
     sub = parser.add_subparsers(dest="command", required=True)

@@ -10,8 +10,8 @@ from .compass import plan_heros_compass_raw
 from .entelechy import score_decisions_raw
 from .imago import audit_imago_drift_raw
 
-SERVER_NAME = "entelechy-imago-arete-compass-mcp"
-SERVER_VERSION = "1.0.0"
+SERVER_NAME = "entelechy-mcp"
+SERVER_VERSION = "1.0.1"
 PROTOCOL_VERSION = "2026-07-28"
 MAX_STDIN_LINE_BYTES = 4_194_304
 

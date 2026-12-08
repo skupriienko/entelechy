@@ -1,61 +1,107 @@
-# entelechy-imago-arete-compass
+# entelechy
 
-[![CI](https://github.com/skupriienko/entelechy-imago-arete-compass/actions/workflows/ci.yml/badge.svg)](https://github.com/skupriienko/entelechy-imago-arete-compass/actions/workflows/ci.yml) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg) ![Zero Dependencies](https://img.shields.io/badge/dependencies-0%20runtime-brightgreen.svg) ![MCP 2026-07-28](https://img.shields.io/badge/MCP-2026--07--28-purple.svg) ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg) [![Try Live](https://img.shields.io/badge/Try%20Live-skupriienko.github.io%2F%23ai--lab-teal.svg)](https://skupriienko.github.io/#ai-lab)
+![Version](https://img.shields.io/badge/version-1.0.1-blue.svg) [![CI](https://github.com/skupriienko/entelechy/actions/workflows/ci.yml/badge.svg)](https://github.com/skupriienko/entelechy/actions/workflows/ci.yml) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg) ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
-Zero-dependency Personal Atlas of Principles compiler, Imago priority-vs-behavior drift auditor, Arete Aristotelian golden-mean ledger, and Hero's Compass milestone graph.
-
-## Why It Exists
-
-Declared values and daily execution diverge silently without quantitative feedback. `entelechy-imago-arete-compass` turns principles, time logs, and milestone DAGs into deterministic alignment audits.
-
-## First-Principles Architecture
-
-- **Entelechy Principle Atlas (`entelechy.py`)**: Compiles weighted `Principle` rulesets (`compile_principle_atlas`) and scores `DecisionOption` candidates (`score_decisions`).
-- **Imago Behavior Drift Auditor (`imago.py`)**: Compares declared priorities against observed `BehaviorEvent` logs (`audit_imago_drift`) to quantify attention drift.
-- **Arete Golden-Mean Ledger (`arete.py`)**: Evaluates `MicroChoice` entries along `VirtueAxis` spectra (`evaluate_arete_ledger`) to flag excess or deficiency.
-- **Hero's Compass DAG Planner (`compass.py`)**: Schedules North-Star `MilestoneNode` dependency graphs (`plan_heros_compass`).
+Stated engineering principles often diverge from actual calendar time and commit history without objective measurement. `entelechy` compiles a Principle Atlas for veto-aware decision scoring, audits Imago priority-vs-behavior drift, tracks Arete golden-mean micro-choices, and plans Hero's Compass milestone DAGs.
 
 ## Installation
 
 ```bash
-pip install "git+https://github.com/skupriienko/entelechy-imago-arete-compass.git"
+pip install -e . --no-build-isolation --no-deps
 ```
 
-## CLI Quickstart
+## Verified Quickstart
+
+### Python API (`examples/quickstart.py`)
+
+```python
+"""Quickstart example for entelechy."""
+from entelechy import (
+    BehaviorEvent,
+    DecisionOption,
+    MicroChoice,
+    MilestoneNode,
+    Principle,
+    VirtueAxis,
+    audit_imago_drift,
+    evaluate_arete_ledger,
+    plan_heros_compass,
+    score_decisions,
+)
+
+
+def main() -> None:
+    scored = score_decisions(
+        principles=[Principle(name="reliability", weight=1.0, veto_threshold=0.4)],
+        options=[DecisionOption(name="canary-rollout", principle_scores={"reliability": 0.9})],
+    )
+    assert scored
+
+    drift = audit_imago_drift({"deep_work": 0.7, "meetings": 0.3}, [BehaviorEvent(category="deep_work", weight=3.0)])
+    assert drift
+
+    arete = evaluate_arete_ledger([VirtueAxis(name="courage")], [MicroChoice(virtue="courage", intensity=0.5)])
+    assert arete
+
+    compass = plan_heros_compass([MilestoneNode(milestone_id="m1", title="Ship v1", effort_hours=4.0)])
+    assert compass
+    print("entelechy quickstart passed:", list(scored.keys()))
+
+
+if __name__ == "__main__":
+    main()
+```
+
+Run the verified example:
+
+```bash
+python examples/quickstart.py
+```
+
+### CLI
+
+```bash
+entelechy --help
+```
 
 Available subcommands: `score-decisions`, `audit-drift`, `arete-ledger`, `plan-compass`
 
-```bash
-entelechy-imago-arete-compass --help
-entelechy-imago-arete-compass score-decisions --help
-```
-
-## Python API Quickstart
-
-```python
-from entelechy_imago_arete_compass import evaluate_arete_ledger_raw
-
-res = evaluate_arete_ledger_raw({"axes": [{"name": "courage", "low": "cowardice", "high": "rashness"}], "choices": []})
-print(res)
-```
-
-## MCP Server Configuration
-
-Expose this toolkit over stdio JSON-RPC 2.0 (`MCP 2026-07-28`) via `entelechy-imago-arete-compass-mcp`.
-
-Available MCP tools: `entelechy_score_decisions`, `imago_audit_drift`, `arete_evaluate_ledger`, `compass_plan_milestones`, `check_license_status`
+### MCP Server (Stdio JSON-RPC 2.0)
 
 ```json
 {
   "mcpServers": {
-    "entelechy-imago-arete-compass": {
-      "command": "entelechy-imago-arete-compass-mcp",
+    "entelechy": {
+      "command": "entelechy-mcp",
       "args": []
     }
   }
 }
 ```
 
+## Technical Architecture & Specialist Reference
+
+Full technical specification: [docs/spec.md](docs/spec.md)
+
+- `entelechy.py` — Personal Atlas of Principles compiler & decision scorer (`compile_principle_atlas`, `score_decisions`).
+- `imago.py` — Priority-vs-behavior drift auditor (`audit_imago_drift`).
+- `arete.py` — Aristotelian golden-mean virtue ledger (`evaluate_arete_ledger`, `classify_virtue_zone`).
+- `compass.py` — Hero's Compass North-Star milestone DAG planner (`plan_heros_compass`).
+
+### Verification
+
+```bash
+pytest -q
+```
+
+## When NOT to Use
+
+Do not use `entelechy` as an employee surveillance system or an automated HR scoring tool.
+
+## Maintainer
+
+Serhii Kupriienko (@skupriienko) — https://github.com/skupriienko · https://skupriienko.github.io/
+
 ## License
 
-Licensed under the **MIT** License. See [LICENSE](LICENSE) for full details.
+Licensed under **MIT**. See [LICENSE](LICENSE) for details.

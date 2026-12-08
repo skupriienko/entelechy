@@ -5,8 +5,8 @@ import io
 import json
 from pathlib import Path
 
-from entelechy_imago_arete_compass.cli import main as cli_main
-from entelechy_imago_arete_compass.mcp_server import PROTOCOL_VERSION, run_stdio_server
+from entelechy.cli import main as cli_main
+from entelechy.mcp_server import PROTOCOL_VERSION, run_stdio_server
 
 
 def test_integration_cli_all_subcommands(tmp_path: Path) -> None:

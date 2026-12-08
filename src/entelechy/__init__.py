@@ -32,4 +32,4 @@ __all__ = [
     "score_decisions",
     "score_decisions_raw",
 ]
-__version__ = "1.0.0"
+__version__ = "1.0.1"

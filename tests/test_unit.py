@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import pytest
 
-from entelechy_imago_arete_compass import (
+from entelechy import (
     BehaviorEvent,
     DecisionOption,
     MicroChoice,

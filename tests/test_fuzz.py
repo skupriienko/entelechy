@@ -5,14 +5,14 @@ import io
 
 import pytest
 
-from entelechy_imago_arete_compass import (
+from entelechy import (
     BehaviorEvent,
     Principle,
     audit_imago_drift,
     compile_principle_atlas,
     plan_heros_compass,
 )
-from entelechy_imago_arete_compass.mcp_server import MAX_STDIN_LINE_BYTES, run_stdio_server
+from entelechy.mcp_server import MAX_STDIN_LINE_BYTES, run_stdio_server
 
 
 def test_fuzz_empty_atlas_and_zero_weights_rejected() -> None:

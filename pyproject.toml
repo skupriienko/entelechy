@@ -2,18 +2,18 @@
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/entelechy-imago-arete-compass"
+Repository = "https://github.com/skupriienko/entelechy"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/entelechy-imago-arete-compass/issues"
+Issues = "https://github.com/skupriienko/entelechy/issues"
 
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "entelechy-imago-arete-compass"
-version = "1.0.0"
-description = "Zero-dependency Personal Atlas of Principles compiler, Imago priority-vs-behavior drift auditor, Arete Aristotelian golden-mean ledger, and Hero's Compass North-Star milestone graph."
+name = "entelechy"
+version = "1.0.1"
+description = "Bridge the gap between stated engineering principles and actual calendar/git behavior via Principle Atlas decision scoring, Imago drift auditing, Arete golden-mean ledgers, and Hero's Compass milestone DAGs."
 readme = "README.md"
 authors = [
     { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -48,14 +48,14 @@ dev = [
 ]
 
 [project.scripts]
-entelechy-imago-arete-compass = "entelechy_imago_arete_compass.cli:main"
-entelechy-imago-arete-compass-mcp = "entelechy_imago_arete_compass.mcp_server:main"
+entelechy = "entelechy.cli:main"
+entelechy-mcp = "entelechy.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-entelechy_imago_arete_compass = ["py.typed"]
+entelechy = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -73,3 +73,7 @@ warn_return_any = true
 warn_unused_configs = true
 ignore_missing_imports = true
 strict = true
+
+[tool.mutmut]
+paths_to_mutate = ["src/entelechy"]
+tests_dir = ["tests"]

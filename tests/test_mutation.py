@@ -1,7 +1,7 @@
 """Mutation-style sensitivity tests for Entelechy, Imago, Arete, and Hero's Compass."""
 from __future__ import annotations
 
-from entelechy_imago_arete_compass import (
+from entelechy import (
     BehaviorEvent,
     DecisionOption,
     MicroChoice,

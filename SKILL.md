@@ -1,20 +1,20 @@
 ---
-name: entelechy-imago-arete-compass
+name: entelechy
 description: Zero-dependency Personal Atlas of Principles compiler, Imago priority-vs-behavior drift auditor, Arete Aristotelian golden-mean ledger, and Hero's Compass North-Star milestone DAG planner.
 ---
 
-# entelechy-imago-arete-compass
+# entelechy
 
 Align decisions, behavior, virtues, and milestones with zero runtime dependencies.
 
 ## CLI Usage
 
 ```bash
-entelechy-imago-arete-compass score-decisions decisions.json
-entelechy-imago-arete-compass audit-drift drift.json
-entelechy-imago-arete-compass arete-ledger ledger.json
-entelechy-imago-arete-compass plan-compass compass.json
-entelechy-imago-arete-compass-mcp
+entelechy score-decisions decisions.json
+entelechy audit-drift drift.json
+entelechy arete-ledger ledger.json
+entelechy plan-compass compass.json
+entelechy-mcp
 ```
 
 ## Consolidated Capabilities

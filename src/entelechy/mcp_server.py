@@ -11,7 +11,7 @@ from .entelechy import score_decisions_raw
 from .imago import audit_imago_drift_raw
 
 SERVER_NAME = "entelechy-mcp"
-SERVER_VERSION = "1.0.1"
+SERVER_VERSION = "1.0.2"
 PROTOCOL_VERSION = "2026-07-28"
 MAX_STDIN_LINE_BYTES = 4_194_304
 

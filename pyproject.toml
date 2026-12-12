@@ -7,12 +7,12 @@ Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
 Issues = "https://github.com/skupriienko/entelechy/issues"
 
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "entelechy"
-version = "1.0.1"
+version = "1.0.2"
 description = "Bridge the gap between stated engineering principles and actual calendar/git behavior via Principle Atlas decision scoring, Imago drift auditing, Arete golden-mean ledgers, and Hero's Compass milestone DAGs."
 readme = "README.md"
 authors = [
@@ -43,8 +43,8 @@ test = [
 dev = [
     "pytest>=8.0.0",
     "hypothesis>=6.100.0",
-    "ruff>=0.4.0",
-    "mypy>=1.9.0",
+    "ruff>=0.11.0",
+    "mypy>=1.14.0",
 ]
 
 [project.scripts]

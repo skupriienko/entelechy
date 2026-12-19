@@ -1,4 +1,5 @@
 """Property-based tests for Entelechy, Imago, Arete, and Hero's Compass."""
+
 from __future__ import annotations
 
 import random
@@ -28,7 +29,9 @@ def test_property_arete_index_bounded() -> None:
     rng = random.Random(22)
     axes = (VirtueAxis(name="temperance"),)
     for _ in range(25):
-        choices = [MicroChoice(virtue="temperance", intensity=rng.uniform(-0.5, 1.5)) for _ in range(5)]
+        choices = [
+            MicroChoice(virtue="temperance", intensity=rng.uniform(-0.5, 1.5)) for _ in range(5)
+        ]
         res = evaluate_arete_ledger(axes, choices)
         assert 0.0 <= res["arete_index"] <= 100.0
         assert 0.0 <= res["golden_mean_rate_pct"] <= 100.0

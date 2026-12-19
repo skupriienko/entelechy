@@ -1,4 +1,5 @@
 """Entelechy: Personal Atlas of Principles compiler & values-aligned decision scorer."""
+
 from __future__ import annotations
 
 from collections.abc import Mapping, Sequence

@@ -1,4 +1,5 @@
 """Zero-dependency CLI for entelechy."""
+
 from __future__ import annotations
 
 import argparse

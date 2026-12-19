@@ -5,4 +5,5 @@ from __future__ import annotations
 
 def test_fuzz_smoke() -> None:
     import entelechy  # noqa: F401
+
     assert True

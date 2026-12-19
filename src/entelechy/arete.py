@@ -1,4 +1,5 @@
 """#181 Arete: Aristotelian virtue golden-mean micro-choice ledger."""
+
 from __future__ import annotations
 
 from collections import defaultdict

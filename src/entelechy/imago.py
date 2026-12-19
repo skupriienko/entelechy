@@ -1,4 +1,5 @@
 """#195 Imago: declared priorities vs calendar/git-log behavior drift auditor."""
+
 from __future__ import annotations
 
 from collections import defaultdict
@@ -27,9 +28,7 @@ def audit_imago_drift(
         observed_totals[ev.category] += max(0.0, ev.weight)
     total_observed = sum(observed_totals.values())
     observed_shares = (
-        {k: v / total_observed for k, v in observed_totals.items()}
-        if total_observed > 0.0
-        else {}
+        {k: v / total_observed for k, v in observed_totals.items()} if total_observed > 0.0 else {}
     )
 
     all_cats = sorted(set(declared_shares) | set(observed_shares))

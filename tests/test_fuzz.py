@@ -1,4 +1,5 @@
 """Fuzz tests for malformed inputs and oversized MCP lines."""
+
 from __future__ import annotations
 
 import io

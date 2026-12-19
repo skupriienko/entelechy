@@ -1,4 +1,5 @@
 """Integration tests for CLI and MCP 2026-07-28 server."""
+
 from __future__ import annotations
 
 import io

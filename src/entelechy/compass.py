@@ -1,4 +1,5 @@
 """#173 Hero's Compass: proactive North-Star milestone DAG planner."""
+
 from __future__ import annotations
 
 from collections import defaultdict, deque

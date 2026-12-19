@@ -1,4 +1,5 @@
 """Mutation-style sensitivity tests for Entelechy, Imago, Arete, and Hero's Compass."""
+
 from __future__ import annotations
 
 from entelechy import (
@@ -27,7 +28,10 @@ def test_mutation_arete_extreme_choice_lowers_index() -> None:
     axes = (VirtueAxis(name="prudence"),)
     balanced = (MicroChoice(virtue="prudence", intensity=0.5),)
     extreme = (MicroChoice(virtue="prudence", intensity=1.0),)
-    assert evaluate_arete_ledger(axes, balanced)["arete_index"] > evaluate_arete_ledger(axes, extreme)["arete_index"]
+    assert (
+        evaluate_arete_ledger(axes, balanced)["arete_index"]
+        > evaluate_arete_ledger(axes, extreme)["arete_index"]
+    )
 
 
 def test_mutation_completing_blocker_unblocks_dependent() -> None:
@@ -44,5 +48,7 @@ def test_mutation_completing_blocker_unblocks_dependent() -> None:
 
 
 def test_mutation_unobserved_priority_creates_hypocrisy_gap() -> None:
-    res = audit_imago_drift({"craft": 0.5, "ops": 0.5}, [BehaviorEvent(category="ops", weight=10.0)])
+    res = audit_imago_drift(
+        {"craft": 0.5, "ops": 0.5}, [BehaviorEvent(category="ops", weight=10.0)]
+    )
     assert "craft" in res["hypocrisy_gaps"]

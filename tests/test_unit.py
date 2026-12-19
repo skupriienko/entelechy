@@ -1,4 +1,5 @@
 """Unit tests for Entelechy, Imago, Arete, and Hero's Compass."""
+
 from __future__ import annotations
 
 import pytest

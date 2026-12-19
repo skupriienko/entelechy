@@ -1,4 +1,5 @@
 """Zero-dependency Entelechy + Imago + Arete + Hero's Compass toolkit."""
+
 from __future__ import annotations
 
 from .arete import classify_virtue_zone, evaluate_arete_ledger, evaluate_arete_ledger_raw

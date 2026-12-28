@@ -19,8 +19,6 @@ pip install -e . --no-build-isolation --no-deps
 
 ## Quickstart
 
-Deterministic `entelechy` workflows and examples for **Quickstart** are documented below.
-
 ### Python API (`examples/quickstart.py`)
 
 ```python

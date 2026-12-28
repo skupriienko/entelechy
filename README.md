@@ -2,7 +2,14 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.1-blue.svg) [![CI](https://github.com/skupriienko/entelechy/actions/workflows/ci.yml/badge.svg)](https://github.com/skupriienko/entelechy/actions/workflows/ci.yml) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg) ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
+`entelechy` is a zero-dependency deterministic CLI, Python SDK, and Stdio MCP tool designed for reproducible local verification with zero external telemetry.
+
+## The Problem
 Stated engineering principles often diverge from actual calendar time and commit history without objective measurement. `entelechy` compiles a Principle Atlas for veto-aware decision scoring, audits Imago priority-vs-behavior drift, tracks Arete golden-mean micro-choices, and plans Hero's Compass milestone DAGs.
+
+```
+Principles + Events -> [Veto-Aware Scorer] -> [Imago Drift Audit] -> [Arete + Compass DAG]
+```
 
 ## Installation
 
@@ -10,7 +17,9 @@ Stated engineering principles often diverge from actual calendar time and commit
 pip install -e . --no-build-isolation --no-deps
 ```
 
-## Verified Quickstart
+## Quickstart
+
+Deterministic `entelechy` workflows and examples for **Quickstart** are documented below.
 
 ### Python API (`examples/quickstart.py`)
 
@@ -100,6 +109,17 @@ Full technical specification: [docs/spec.md](docs/spec.md)
 ```bash
 pytest -q
 ```
+
+## Competitive Comparison Matrix
+
+| Capability | `entelechy` | OKR Tools | Spreadsheets | Journaling Apps |
+| :--- | :--- | :--- | :--- | :--- |
+| Veto-aware principle scoring | Built-in | None | Manual | None |
+| Imago priority-vs-behavior drift | Deterministic | Subjective check-ins | Manual pivot | Narrative-only |
+| Arete golden-mean ledger | Built-in | None | None | None |
+| MCP stdio server | Yes | Cloud SaaS | Local file | None |
+
+See [docs/COMPETITIVE_RESEARCH.md](docs/COMPETITIVE_RESEARCH.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for details.
 
 ## When NOT to Use
 
